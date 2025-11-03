@@ -1,3 +1,8 @@
+* {
+    font-family: "PT Serif", serif;
+    font-size: 25px;
+}
+
 html,
 body {
     margin: 0;
@@ -12,8 +17,7 @@ h1 {
 }
 
 p {
-    font-family: "PT Serif", serif;
-    font-size: 40px;
+
     margin: 0;
     margin-bottom: 50px;
     padding-left: 15px;
@@ -49,14 +53,56 @@ figure {
     margin-left: 15px;
 }
 
-figcaption {
-    font-family: "PT Serif", serif;
+section > p > span {
+    background-color: yellow;
+    font-size: 25px;
 }
 
-section>p>span {
+span {
     background-color: yellow;
 }
 
-li {
-    font-size: 40px;
+th {
+    color: white;
+    background-color: blue;
+    justify-content: left;
+    font-size: 30px;
+    margin: 10px;
+}
+
+.th-terzo {
+    text-align: left;
+}
+
+.td-centrale {
+    text-align: center;
+}
+
+.tr {
+    background-color: hsl(180, 34%, 40%);
+}
+
+thead th {
+  padding: 4px 8px;       /* padding più piccolo */
+  
+  line-height: 1.2;       /* altezza riga più compatta */
+}
+tbody td {
+  padding: 10px 15px;     /* padding più grande per il corpo */
+         /* font leggermente più grande */
+  line-height: 1.5;
+}
+
+table {
+    width: 100%;
+}
+
+.image-container {
+  position: relative;         
+  display: inline-block;
+}
+
+.image-container .text {
+    position: absolute;
+    top: 50%;
 }
