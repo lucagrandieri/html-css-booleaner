@@ -1,0 +1,17 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.pattern {
+    background-size: 25%;
+    background-image: url(../imgs/pattern.png);
+    background-color: #6495ed;
+}
+
+.logo {
+    display: block;
+    width: 10%;
+    padding-top: 100px;
+}
