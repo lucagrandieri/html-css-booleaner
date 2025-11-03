@@ -47,3 +47,7 @@ margin-left: 15px;
 figcaption {
     font-family: "PT Serif", serif;
 }
+
+section > p > span {
+    background-color: yellow;
+}
