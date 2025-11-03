@@ -4,6 +4,21 @@ body {
     padding: 0;
 }
 
+h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 90px;
+    margin: 0;
+    padding-left: 15px;
+}
+
+p {
+    font-family: "PT Serif", serif;
+    font-size: 50px;
+    margin: 0;
+    padding-left: 15px;
+    color: hsl(0, 0%, 36%);
+}
+
 .pattern {
     background-size: 25%;
     background-image: url(../imgs/pattern.png);
@@ -14,4 +29,12 @@ body {
     display: block;
     width: 10%;
     padding-top: 100px;
+}
+
+.booleaner {
+    color: rgb(45, 169, 240);
+}
+
+.data {
+    font-size: 35px;
 }
