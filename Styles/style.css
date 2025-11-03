@@ -27,8 +27,9 @@ p {
 
 .logo {
     display: block;
-    width: 10%;
+    width: 50%;
     padding-top: 100px;
+
 }
 
 .booleaner {
@@ -37,4 +38,12 @@ p {
 
 .data {
     font-size: 35px;
+}
+
+figure {
+margin-left: 15px;
+}
+
+figcaption {
+    font-family: "PT Serif", serif;
 }
